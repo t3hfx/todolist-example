@@ -67,3 +67,7 @@ npm run lint       # Запустить Oxlint
 npm run build      # Собрать production-версию в dist/
 npm run preview    # Локально посмотреть production-сборку
 ```
+
+## Публикация на GitHub Pages
+
+Workflow `.github/workflows/deploy.yml` собирает и публикует сайт при каждом push в `main` (а также поддерживает ручной запуск через GitHub Actions). В настройках репозитория в **Settings → Pages → Build and deployment** выберите **GitHub Actions**. После успешного запуска сайт будет доступен по адресу `https://t3hfx.github.io/todolist-example/`.
